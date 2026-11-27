@@ -79,7 +79,7 @@ loadWishes();
 
 
 // Nhạc nền Christmas Lofi từ file MP3 trong thư mục music.
-const christmasMusic = new Audio("music/christmas-lofi.mp3");
+const christmasMusic = new Audio("christmas-lofi.mp3");
 christmasMusic.loop = true;
 christmasMusic.volume = 0.5; // Âm lượng từ 0.0 đến 1.0
 
